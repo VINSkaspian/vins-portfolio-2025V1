@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vins | Python Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <img src="assets/avatar_cropped.png" alt="Avatar" class="avatar" />
+    <h1>Vitalii Bohdan <span class="aka">(Vins)</span></h1>
+    <p class="role">Python Developer</p>
+    <div class="langs">
+      <a href="index.html">UA</a> | 
+      <a href="ru.html">RU</a> | 
+      <a href="en.html">EN</a> | 
+      <a href="fr.html">FR</a>
+    </div>
+    <a href="#contact" class="btn">Написати мені</a>
+  </header>
+
+  <section>
+    <h2>Мої проєкти</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>SmartContactBot</h3>
+        <p>Бот-асистент для контактів, днів народжень, нотаток з CLI- та Telegram-інтерфейсом.</p>
+      </div>
+      <div class="card">
+        <h3>WebParser360</h3>
+        <p>Парсер новин українських ресурсів з фільтрами та авто-розсилкою в Telegram.</p>
+      </div>
+      <div class="card">
+        <h3>AutoMailer Pro</h3>
+        <p>Утиліта для генерації та надсилання HTML email-розсилок на основі шаблонів і CSV.</p>
+      </div>
+      <div class="card">
+        <h3>Notely CLI</h3>
+        <p>Простий CLI-менеджер нотаток з фільтрацією за тегами та збереженням у JSON.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Контакти</h2>
+    <p>Email: <a href="mailto:vinskaspianwork@gmail.com">vinskaspianwork@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/VINSkaspian" target="_blank">VINSkaspian</a></p>
+    <p>Telegram: <a href="https://t.me/VinsentLumen" target="_blank">@VinsentLumen</a></p>
+
+    <form action="https://formspree.io/f/your_form_id" method="POST">
+      <input type="text" name="name" placeholder="Ваше ім’я" required />
+      <input type="email" name="_replyto" placeholder="Ваш email" required />
+      <textarea name="message" placeholder="Ваше повідомлення" required></textarea>
+      <button type="submit">Надіслати</button>
+    </form>
+  </section>
+</body>
+</html>
